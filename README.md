@@ -2,7 +2,7 @@
 
 基于 **Spring + SpringMVC + MyBatis** 的 Maven Web 工程，包含：**用户、桩位、预约、订单、计费、统计**六大模块，带完整 Web 管理界面。
 
-仓库地址：<https://github.com/6470-ai/->
+仓库地址：<https://github.com/6470-ai/javaee-cd-2026-24110741028-liushiqi>
 
 ## 技术栈
 
@@ -21,6 +21,9 @@
 
 | 目录 | 内容 |
 |---|---|
+| [`docs/需求文档.md`](docs/需求文档.md) | 角色、功能需求、业务规则与验收要点 |
+| [`docs/架构与数据库文档.md`](docs/架构与数据库文档.md) | 分层架构、包结构、5 张表结构与 ER 关系、关键流程 |
+| [`AI_LOG.md`](AI_LOG.md) | AI 辅助编程记录：使用工具、分阶段协助内容、人工核对与风险点 |
 | [`docs/实验报告/`](docs/实验报告/) | 课程八份实验报告（Word），含真实运行截图与命令证据 |
 | [`lab-demo/`](lab-demo/) | 实验一至三的练习工程：Servlet 生命周期、JDBC 台账 CRUD、会话与过滤器链 |
 | [`DEPLOY.md`](DEPLOY.md) | 三种部署方式、故障分支、回滚步骤 |
