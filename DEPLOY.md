@@ -30,7 +30,7 @@ mysql --version
 ## 二、获取代码
 
 ```bash
-git clone https://github.com/6470-ai/-.git charging-pile
+git clone https://github.com/6470-ai/javaee-cd-2026-24110741028-liushiqi.git charging-pile
 cd charging-pile
 ```
 
